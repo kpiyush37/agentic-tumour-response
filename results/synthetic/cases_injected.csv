@@ -1,0 +1,101 @@
+patient,visit,expert,injected,inject_desc,pred_no_verifier,pred,decision,confidence,retries,n_warn,n_fail,flagged,final_source
+Patient-001,week-012,SD,none,,PD,PD,answer,0.7871798060184034,0,1,0,True,hd-glio
+Patient-001,week-020,PD,shift,mask shifted at week-020,PD,PD,answer,1.0310535533228868,0,0,0,False,hd-glio
+Patient-001,week-030,PD,swap,week-020 and week-030 swapped,PD,PD,answer,1.0383722002027838,0,0,0,False,hd-glio
+Patient-002,week-015,SD,shift,mask shifted at week-015,PD,PD,abstain,0.27275326797385624,0,3,0,True,hd-glio
+Patient-002,week-027,PD,none,,PD,PD,answer,0.7799625468164794,0,1,0,True,hd-glio
+Patient-002,week-036,PD,none,,PD,PD,answer,0.7799625468164794,0,1,0,True,hd-glio
+Patient-002,week-044,PD,none,,PD,PD,answer,0.7799625468164794,0,1,0,True,hd-glio
+Patient-002,week-053,PD,none,,PD,PD,answer,0.7799625468164794,0,1,0,True,hd-glio
+Patient-003,week-013,SD,none,,SD,SD,answer,1.0416796753044022,0,0,0,False,hd-glio
+Patient-003,week-023,PD,none,,SD,SD,answer,1.0414594151407488,0,0,0,False,hd-glio
+Patient-003,week-032,PD,none,,SD,SD,answer,0.7916796753044021,0,1,0,True,hd-glio
+Patient-004,week-013,SD,shift,mask shifted at week-013,PR,PR,abstain,0.5284262295081967,0,2,0,True,hd-glio
+Patient-004,week-022,SD,none,,PD,PD,abstain,0.5321842212835536,0,2,0,True,hd-glio
+Patient-004,week-032,SD,erode,mask eroded (r=3) at week-032,PR,SD,abstain,0.1721441947565543,1,3,0,True,deepbratumia
+Patient-004,week-041,PD,none,,PD,PD,abstain,0.5321842212835536,0,2,0,True,hd-glio
+Patient-004,week-052,PD,erode,mask eroded (r=3) at week-052,PR,PR,abstain,0.28218422128355364,0,3,0,True,hd-glio
+Patient-004,week-064,PD,none,,PD,PD,answer,0.7821842212835536,0,1,0,True,hd-glio
+Patient-005,week-013,PD,none,,SD,SD,answer,1.0342696629213484,0,0,0,False,hd-glio
+Patient-005,week-021,PR,drop_lesion,largest lesion removed at baseline week-001,PD,PR,abstain,0.15,1,3,0,True,deepbratumia
+Patient-005,week-030,PR,none,,SD,PR,answer,0.6842696629213484,1,1,0,True,deepbratumia
+Patient-005,week-038,PR,erode,mask eroded (r=3) at week-038,CR,PR,abstain,0.4,1,2,0,True,deepbratumia
+Patient-005,week-046,PR,erode,mask eroded (r=3) at week-046,CR,PR,answer,0.65,1,1,0,True,deepbratumia
+Patient-005,week-058,PR,none,,PR,PR,answer,0.9342696629213484,1,0,0,True,deepbratumia
+Patient-006,week-011,SD,none,,SD,SD,abstain,0.529913137893594,0,2,0,True,hd-glio
+Patient-006,week-020,SD,none,,PD,PD,abstain,0.5290909090909091,0,2,0,True,hd-glio
+Patient-006,week-030,SD,none,,SD,SD,answer,1.05,0,0,0,False,hd-glio
+Patient-006,week-039,SD,none,,PD,PD,abstain,0.5380395025603512,0,2,0,True,hd-glio
+Patient-007,week-015,SD,none,,SD,SD,abstain,0.5365839667288111,0,2,0,True,hd-glio
+Patient-007,week-024,PD,none,,PD,PD,answer,1.036583966728811,0,0,0,False,hd-glio
+Patient-007,week-034,PD,none,,PD,PD,answer,1.036583966728811,0,0,0,False,hd-glio
+Patient-007,week-043,PD,none,,PD,PD,answer,1.036583966728811,0,0,0,False,hd-glio
+Patient-007,week-052,PD,none,,PD,PD,answer,1.036583966728811,0,0,0,False,hd-glio
+Patient-008,week-014,PR,shift,mask shifted at week-014,SD,SD,answer,0.7802125369921981,0,1,0,True,hd-glio
+Patient-008,week-022,CR,none,,SD,SD,answer,0.7865654205607476,0,1,0,True,hd-glio
+Patient-008,week-031,SD,none,,PD,PD,abstain,0.5361003861003861,0,2,0,True,hd-glio
+Patient-009,week-010,PD,none,,SD,SD,abstain,0.5362270714737508,0,2,0,True,hd-glio
+Patient-009,week-021,PD,none,,PD,PD,answer,1.0362270714737507,0,0,0,False,hd-glio
+Patient-009,week-033,PD,none,,PD,PD,answer,1.0362270714737507,0,0,0,False,hd-glio
+Patient-009,week-044,PD,none,,PD,PD,answer,1.0362270714737507,0,0,0,False,hd-glio
+Patient-009,week-054,PD,none,,PD,PD,answer,1.0362270714737507,0,0,0,False,hd-glio
+Patient-010,week-012,SD,none,,SD,SD,answer,1.0431765866491285,0,0,0,False,hd-glio
+Patient-010,week-020,SD,none,,SD,SD,answer,0.7892641129032258,0,1,0,True,hd-glio
+Patient-010,week-032,PR,none,,PR,PR,answer,1.0358294930875576,0,0,0,False,hd-glio
+Patient-010,week-040,PR,none,,PR,PR,answer,1.0367447595561037,0,0,0,False,hd-glio
+Patient-010,week-049,PR,none,,PR,PR,answer,1.0431765866491285,0,0,0,False,hd-glio
+Patient-010,week-059,PR,none,,PR,PR,answer,1.034934497816594,0,0,0,False,hd-glio
+Patient-011,week-012,SD,swap,week-002 and week-012 swapped,SD,SD,answer,1.0368074063683546,0,0,0,False,hd-glio
+Patient-011,week-024,PD,none,,PD,PD,answer,1.0368074063683546,0,0,0,False,hd-glio
+Patient-011,week-032,PD,swap,week-024 and week-032 swapped,PD,PD,abstain,0.5368074063683546,0,2,0,True,hd-glio
+Patient-011,week-041,PD,none,,PD,PD,answer,1.0368074063683546,0,0,0,False,hd-glio
+Patient-011,week-053,PD,none,,PD,PD,answer,0.7868074063683546,0,1,0,True,hd-glio
+Patient-011,week-061,PD,corrupt_registration,registration rotated by 16 deg,PD,PD,answer,0.9368074063683546,1,0,0,True,hd-glio
+Patient-012,week-009,SD,none,,SD,SD,answer,1.0418422922093298,0,0,0,False,hd-glio
+Patient-012,week-018,SD,swap,week-009 and week-018 swapped,SD,SD,answer,1.0418422922093298,0,0,0,False,hd-glio
+Patient-012,week-030,SD,none,,PD,PD,abstain,0.5207261093337042,0,2,0,True,hd-glio
+Patient-012,week-038,PD,drop_lesion,largest lesion removed at baseline week-001,PD,PD,answer,0.65,1,1,0,True,deepbratumia
+Patient-012,week-050,PD,none,,PD,PD,answer,1.0397199563234634,0,0,0,False,hd-glio
+Patient-012,week-059,PD,none,,PD,PD,answer,1.0456445443432312,0,0,0,False,hd-glio
+Patient-013,week-012,SD,erode,mask eroded (r=3) at week-012,PR,PR,abstain,0.5171086087904104,0,2,0,True,hd-glio
+Patient-013,week-022,SD,corrupt_registration,registration rotated by 20 deg,SD,SD,answer,0.9500000000000001,1,0,0,True,hd-glio
+Patient-013,week-034,PD,none,,PD,PD,answer,1.05,0,0,0,False,hd-glio
+Patient-013,week-046,SD,drop_lesion,largest lesion removed at baseline week-003,PD,SD,abstain,0.4,1,2,0,True,deepbratumia
+Patient-013,week-055,PD,erode,mask eroded (r=3) at week-055,PR,PD,abstain,0.40909527237820975,1,2,0,True,deepbratumia
+Patient-013,week-066,PD,none,,SD,SD,abstain,0.5,0,2,0,True,hd-glio
+Patient-014,week-015,SD,corrupt_registration,registration rotated by 27 deg,CR,SD,abstain,0.4,1,2,0,True,deepbratumia
+Patient-014,week-025,SD,none,,PD,SD,abstain,0.44265427769985977,1,2,0,True,deepbratumia
+Patient-014,week-034,SD,drop_lesion,largest lesion removed at baseline week-003,PD,SD,abstain,0.4,1,2,0,True,deepbratumia
+Patient-014,week-044,SD,none,,PD,PD,answer,0.6811499373520813,1,1,0,True,deepbratumia
+Patient-014,week-055,SD,none,,PD,SD,abstain,0.45,1,2,0,True,deepbratumia
+Patient-014,week-064,SD,corrupt_registration,registration rotated by 16 deg,PD,SD,answer,0.7000000000000001,1,1,0,True,deepbratumia
+Patient-014,week-072,SD,none,,PD,SD,abstain,0.4433393884347563,1,2,0,True,deepbratumia
+Patient-015,week-012,SD,none,,SD,SD,answer,0.7866666666666666,0,1,0,True,hd-glio
+Patient-015,week-022,SD,none,,PD,PD,answer,1.0366666666666666,0,0,0,False,hd-glio
+Patient-015,week-033,PD,none,,PD,PD,answer,1.0366666666666666,0,0,0,False,hd-glio
+Patient-015,week-042,PD,none,,PD,PD,answer,1.0366666666666666,0,0,0,False,hd-glio
+Patient-015,week-052,PD,none,,PD,PD,answer,1.0366666666666666,0,0,0,False,hd-glio
+Patient-016,week-014,SD,none,,PD,PD,answer,0.7859303701199932,0,1,0,True,hd-glio
+Patient-016,week-026,PD,none,,PD,PD,answer,1.0359303701199933,0,0,0,False,hd-glio
+Patient-016,week-037,PD,none,,PD,PD,answer,1.0359303701199933,0,0,0,False,hd-glio
+Patient-016,week-045,PD,none,,PD,PD,answer,1.0359303701199933,0,0,0,False,hd-glio
+Patient-016,week-055,PD,none,,PD,PD,answer,1.0359303701199933,0,0,0,False,hd-glio
+Patient-017,week-009,PD,none,,PD,PD,answer,1.0411637931034483,0,0,0,False,hd-glio
+Patient-017,week-021,SD,none,,SD,SD,answer,0.78506629448709,0,1,0,True,hd-glio
+Patient-017,week-032,PD,none,,PD,PD,answer,1.05,0,0,0,False,hd-glio
+Patient-017,week-041,PD,none,,PD,PD,answer,1.040030452436195,0,0,0,False,hd-glio
+Patient-018,week-013,SD,none,,SD,SD,answer,1.0338103756708408,0,0,0,False,hd-glio
+Patient-018,week-025,SD,none,,SD,SD,answer,0.7903298969072166,0,1,0,True,hd-glio
+Patient-018,week-033,PR,none,,PR,PR,abstain,0.5313692946058092,0,2,0,True,hd-glio
+Patient-018,week-043,PR,swap,week-033 and week-043 swapped,PR,PR,abstain,0.5313692946058092,0,2,0,True,hd-glio
+Patient-018,week-051,PR,none,,PR,PR,answer,0.7744299674267101,0,1,0,True,hd-glio
+Patient-019,week-010,SD,none,,SD,SD,answer,1.042750573833206,0,0,0,False,hd-glio
+Patient-019,week-018,PR,none,,PR,PR,answer,1.042750573833206,0,0,0,False,hd-glio
+Patient-019,week-028,PR,drop_lesion,largest lesion removed at baseline week-001,SD,PD,abstain,-0.1,1,4,0,True,deepbratumia
+Patient-019,week-040,PR,none,,PR,PR,answer,1.0333333333333334,0,0,0,False,hd-glio
+Patient-020,week-014,SD,none,,SD,SD,answer,0.7829640718562875,0,1,0,True,hd-glio
+Patient-020,week-025,SD,none,,SD,SD,answer,1.040484564282923,0,0,0,False,hd-glio
+Patient-020,week-036,SD,erode,mask eroded (r=3) at week-036,PR,PR,abstain,0.5211616161616162,0,2,0,True,hd-glio
+Patient-020,week-047,PD,none,,PD,PD,answer,1.05,0,0,0,False,hd-glio
+Patient-020,week-057,PD,none,,PD,PD,answer,1.05,0,0,0,False,hd-glio
+Patient-020,week-068,PD,none,,PD,PD,answer,1.05,0,0,0,False,hd-glio

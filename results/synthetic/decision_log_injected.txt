@@ -1,0 +1,1371 @@
+=== Patient-001 week-012 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:7.3, week-012:17.1 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.85
+  [pass] source_agreement: week-012: Dice 0.74
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: continue
+  final: answer PD
+
+=== Patient-001 week-020 | expert PD | injected shift mask shifted at week-020
+source=hd-glio reg=default vols(ml)=week-002:7.3, week-012:17.1, week-020:14.1 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.85
+  [pass] source_agreement: week-020: Dice 0.62
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-001 week-030 | expert PD | injected swap week-020 and week-030 swapped
+source=hd-glio reg=default vols(ml)=week-002:7.3, week-012:17.1, week-020:31.0, week-030:14.1 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.85
+  [pass] source_agreement: week-030: Dice 0.77
+  [pass] registration: NCC after registration 0.91
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-002 week-015 | expert SD | injected shift mask shifted at week-015
+source=hd-glio reg=default vols(ml)=week-003:1.9, week-015:4.1 new_lesion=False -> PD
+  [warn] source_agreement: week-003: Dice 0.60, volume ratio 2.3
+  [warn] source_agreement: week-015: Dice 0.46, volume ratio 1.0
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: abstain
+  final: abstain PD
+
+=== Patient-002 week-027 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:1.9, week-015:4.1, week-027:9.8 new_lesion=False -> PD
+  [warn] source_agreement: week-003: Dice 0.60, volume ratio 2.3
+  [pass] source_agreement: week-027: Dice 1.00
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-002 week-036 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:1.9, week-015:4.1, week-027:9.8, week-036:6.7 new_lesion=False -> PD
+  [warn] source_agreement: week-003: Dice 0.60, volume ratio 2.3
+  [pass] source_agreement: week-036: Dice 0.84
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-002 week-044 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:1.9, week-015:4.1, week-027:9.8, week-036:6.7, week-044:10.2 new_lesion=False -> PD
+  [warn] source_agreement: week-003: Dice 0.60, volume ratio 2.3
+  [pass] source_agreement: week-044: Dice 0.75
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-002 week-053 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:1.9, week-015:4.1, week-027:9.8, week-036:6.7, week-044:10.2, week-053:32.3 new_lesion=False -> PD
+  [warn] source_agreement: week-003: Dice 0.60, volume ratio 2.3
+  [pass] source_agreement: week-053: Dice 1.00
+  [pass] registration: NCC after registration 0.93
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-003 week-013 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:6.3, week-013:6.8 new_lesion=False -> SD
+  [pass] source_agreement: week-001: Dice 0.83
+  [pass] source_agreement: week-013: Dice 0.84
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-003 week-023 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:6.3, week-013:6.8, week-023:7.2 new_lesion=False -> SD
+  [pass] source_agreement: week-001: Dice 0.83
+  [pass] source_agreement: week-023: Dice 0.83
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-003 week-032 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:6.3, week-013:6.8, week-023:7.2, week-032:7.1 new_lesion=False -> SD
+  [pass] source_agreement: week-001: Dice 0.83
+  [pass] source_agreement: week-032: Dice 1.00
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: continue
+  final: answer SD
+
+=== Patient-004 week-013 | expert SD | injected shift mask shifted at week-013
+source=hd-glio reg=default vols(ml)=week-001:16.8, week-013:4.2 new_lesion=False -> PR
+  [warn] source_agreement: week-001: Dice 0.64, volume ratio 2.1
+  [pass] source_agreement: week-013: Dice 0.57
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PR with primary source, SD with the other source
+  decision: abstain
+  final: abstain PR
+
+=== Patient-004 week-022 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:16.8, week-013:4.2, week-022:8.1 new_lesion=False -> PD
+  [warn] source_agreement: week-001: Dice 0.64, volume ratio 2.1
+  [pass] source_agreement: week-022: Dice 1.00
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: abstain
+  final: abstain PD
+
+=== Patient-004 week-032 | expert SD | injected erode mask eroded (r=3) at week-032
+source=hd-glio reg=default vols(ml)=week-001:16.8, week-013:4.2, week-022:8.1, week-032:1.6 new_lesion=False -> PR
+  [warn] source_agreement: week-001: Dice 0.64, volume ratio 2.1
+  [warn] source_agreement: week-032: Dice 0.44, volume ratio 3.5
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [fail] volume_plausibility: week-022->week-032: 8.1 -> 1.6 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PR with primary source, SD with the other source
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-001:8.0, week-013:6.1, week-022:8.1, week-032:5.6 new_lesion=False -> SD
+  [warn] source_agreement: week-001: Dice 0.64, volume ratio 2.1
+  [warn] source_agreement: week-032: Dice 0.44, volume ratio 3.5
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: SD with primary source, PR with the other source
+  decision: abstain
+  final: abstain SD
+
+=== Patient-004 week-041 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:16.8, week-013:4.2, week-022:8.1, week-032:7.7, week-041:13.0 new_lesion=False -> PD
+  [warn] source_agreement: week-001: Dice 0.64, volume ratio 2.1
+  [pass] source_agreement: week-041: Dice 0.72
+  [pass] registration: NCC after registration 0.96
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: abstain
+  final: abstain PD
+
+=== Patient-004 week-052 | expert PD | injected erode mask eroded (r=3) at week-052
+source=hd-glio reg=default vols(ml)=week-001:16.8, week-013:4.2, week-022:8.1, week-032:7.7, week-041:13.0, week-052:5.4 new_lesion=False -> PR
+  [warn] source_agreement: week-001: Dice 0.64, volume ratio 2.1
+  [pass] source_agreement: week-052: Dice 0.70
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [warn] perturbation_stability: PR flips to PD under +/-15 % volume jitter
+  [warn] label_stability: PR with primary source, PD with the other source
+  decision: abstain
+  final: abstain PR
+
+=== Patient-004 week-064 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:16.8, week-013:4.2, week-022:8.1, week-032:7.7, week-041:13.0, week-052:17.0, week-064:26.8 new_lesion=False -> PD
+  [warn] source_agreement: week-001: Dice 0.64, volume ratio 2.1
+  [pass] source_agreement: week-064: Dice 0.78
+  [pass] registration: NCC after registration 0.94
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-005 week-013 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:5.1, week-013:6.1 new_lesion=False -> SD
+  [pass] source_agreement: week-001: Dice 0.69
+  [pass] source_agreement: week-013: Dice 0.83
+  [pass] registration: NCC after registration 0.96
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-005 week-021 | expert PR | injected drop_lesion largest lesion removed at baseline week-001
+source=hd-glio reg=default vols(ml)=week-001:0.0, week-013:6.1, week-021:11.8 new_lesion=False -> PD
+  [warn] source_agreement: week-001: Dice 0.00, volume ratio 9871.9
+  [warn] source_agreement: week-021: Dice 0.23, volume ratio 7.8
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 0 new
+  [fail] volume_plausibility: week-001->week-013: 0.0 -> 6.1 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, PR with the other source
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-001:9.9, week-013:4.3, week-021:1.5 new_lesion=False -> PR
+  [warn] source_agreement: week-001: Dice 0.00, volume ratio 9871.9
+  [warn] source_agreement: week-021: Dice 0.23, volume ratio 7.8
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PR with primary source, PD with the other source
+  decision: abstain
+  final: abstain PR
+
+=== Patient-005 week-030 | expert PR | injected none 
+source=hd-glio reg=default vols(ml)=week-001:5.1, week-013:6.1, week-021:11.8, week-030:2.3 new_lesion=False -> SD
+  [pass] source_agreement: week-001: Dice 0.69
+  [pass] source_agreement: week-030: Dice 0.76
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [fail] volume_plausibility: week-021->week-030: 11.8 -> 2.3 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: SD with primary source, PR with the other source
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-001:9.9, week-013:4.3, week-021:1.5, week-030:1.4 new_lesion=False -> PR
+  [pass] source_agreement: week-001: Dice 0.69
+  [pass] source_agreement: week-030: Dice 0.76
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PR with primary source, SD with the other source
+  decision: continue
+  final: answer PR
+
+=== Patient-005 week-038 | expert PR | injected erode mask eroded (r=3) at week-038
+source=hd-glio reg=default vols(ml)=week-001:5.1, week-013:6.1, week-021:11.8, week-030:2.3, week-038:0.0 new_lesion=False -> CR
+  [pass] source_agreement: week-001: Dice 0.69
+  [warn] source_agreement: week-038: Dice 0.00, volume ratio 1852.9
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 0 matched, 0 new
+  [fail] volume_plausibility: week-021->week-030: 11.8 -> 2.3 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: CR with primary source, PR with the other source
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-001:9.9, week-013:4.3, week-021:1.5, week-030:1.4, week-038:1.9 new_lesion=False -> PR
+  [pass] source_agreement: week-001: Dice 0.69
+  [warn] source_agreement: week-038: Dice 0.00, volume ratio 1852.9
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PR with primary source, CR with the other source
+  decision: abstain
+  final: abstain PR
+
+=== Patient-005 week-046 | expert PR | injected erode mask eroded (r=3) at week-046
+source=hd-glio reg=default vols(ml)=week-001:5.1, week-013:6.1, week-021:11.8, week-030:2.3, week-038:0.6, week-046:0.0 new_lesion=False -> CR
+  [pass] source_agreement: week-001: Dice 0.69
+  [pass] source_agreement: week-046: both sources ~empty
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 0 matched, 0 new
+  [fail] volume_plausibility: week-021->week-030: 11.8 -> 2.3 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: CR with primary source, PR with the other source
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-001:9.9, week-013:4.3, week-021:1.5, week-030:1.4, week-038:1.9, week-046:0.3 new_lesion=False -> PR
+  [pass] source_agreement: week-001: Dice 0.69
+  [pass] source_agreement: week-046: both sources ~empty
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PR with primary source, CR with the other source
+  decision: continue
+  final: answer PR
+
+=== Patient-005 week-058 | expert PR | injected none 
+source=hd-glio reg=default vols(ml)=week-001:5.1, week-013:6.1, week-021:11.8, week-030:2.3, week-038:0.6, week-046:0.3, week-058:0.4 new_lesion=False -> PR
+  [pass] source_agreement: week-001: Dice 0.69
+  [pass] source_agreement: week-058: both sources ~empty
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [fail] volume_plausibility: week-021->week-030: 11.8 -> 2.3 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-001:9.9, week-013:4.3, week-021:1.5, week-030:1.4, week-038:1.9, week-046:0.3, week-058:0.4 new_lesion=False -> PR
+  [pass] source_agreement: week-001: Dice 0.69
+  [pass] source_agreement: week-058: both sources ~empty
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PR
+
+=== Patient-006 week-011 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:1.4, week-011:1.9 new_lesion=False -> SD
+  [pass] source_agreement: week-002: Dice 1.00
+  [warn] source_agreement: week-011: Dice 0.60, volume ratio 2.3
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: abstain
+  final: abstain SD
+
+=== Patient-006 week-020 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:1.4, week-011:1.9, week-020:4.2 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 1.00
+  [warn] source_agreement: week-020: Dice 0.58, volume ratio 2.4
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: abstain
+  final: abstain PD
+
+=== Patient-006 week-030 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:1.4, week-011:1.9, week-020:4.2, week-030:1.8 new_lesion=False -> SD
+  [pass] source_agreement: week-002: Dice 1.00
+  [pass] source_agreement: week-030: Dice 1.00
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-006 week-039 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:1.4, week-011:1.9, week-020:4.2, week-030:1.8, week-039:2.9 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 1.00
+  [pass] source_agreement: week-039: Dice 0.76
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [warn] perturbation_stability: PD flips to SD under +/-15 % volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: abstain
+  final: abstain PD
+
+=== Patient-007 week-015 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:14.9, week-015:19.9 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 0.73
+  [pass] source_agreement: week-015: Dice 0.76
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [warn] perturbation_stability: SD flips to PD under +/-15 % volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: abstain
+  final: abstain SD
+
+=== Patient-007 week-024 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:14.9, week-015:19.9, week-024:29.5 new_lesion=False -> PD
+  [pass] source_agreement: week-003: Dice 0.73
+  [pass] source_agreement: week-024: Dice 0.90
+  [pass] registration: NCC after registration 0.95
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-007 week-034 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:14.9, week-015:19.9, week-024:29.5, week-034:44.6 new_lesion=False -> PD
+  [pass] source_agreement: week-003: Dice 0.73
+  [pass] source_agreement: week-034: Dice 1.00
+  [pass] registration: NCC after registration 0.93
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-007 week-043 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:14.9, week-015:19.9, week-024:29.5, week-034:44.6, week-043:46.4 new_lesion=True -> PD
+  [pass] source_agreement: week-003: Dice 0.73
+  [pass] source_agreement: week-043: Dice 0.83
+  [pass] registration: NCC after registration 0.92
+  [pass] tracking: 1 matched, 1 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-007 week-052 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:14.9, week-015:19.9, week-024:29.5, week-034:44.6, week-043:46.4, week-052:99.9 new_lesion=False -> PD
+  [pass] source_agreement: week-003: Dice 0.73
+  [pass] source_agreement: week-052: Dice 0.93
+  [pass] registration: NCC after registration 0.87
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-008 week-014 | expert PR | injected shift mask shifted at week-014
+source=hd-glio reg=default vols(ml)=week-003:10.0, week-014:10.9 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-014: Dice 0.60
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: continue
+  final: answer SD
+
+=== Patient-008 week-022 | expert CR | injected none 
+source=hd-glio reg=default vols(ml)=week-003:10.0, week-014:10.9, week-022:8.5 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-022: Dice 0.73
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: continue
+  final: answer SD
+
+=== Patient-008 week-031 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:10.0, week-014:10.9, week-022:8.5, week-031:13.4 new_lesion=False -> PD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-031: Dice 0.72
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [warn] perturbation_stability: PD flips to SD under +/-15 % volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: abstain
+  final: abstain PD
+
+=== Patient-009 week-010 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:13.6, week-010:18.9 new_lesion=False -> SD
+  [pass] source_agreement: week-002: Dice 0.72
+  [pass] source_agreement: week-010: Dice 0.88
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [warn] perturbation_stability: SD flips to PD under +/-15 % volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: abstain
+  final: abstain SD
+
+=== Patient-009 week-021 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:13.6, week-010:18.9, week-021:25.8 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.72
+  [pass] source_agreement: week-021: Dice 1.00
+  [pass] registration: NCC after registration 0.94
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-009 week-033 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:13.6, week-010:18.9, week-021:25.8, week-033:25.6 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.72
+  [pass] source_agreement: week-033: Dice 1.00
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-009 week-044 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:13.6, week-010:18.9, week-021:25.8, week-033:25.6, week-044:80.0 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.72
+  [pass] source_agreement: week-044: Dice 1.00
+  [pass] registration: NCC after registration 0.80
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-009 week-054 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:13.6, week-010:18.9, week-021:25.8, week-033:25.6, week-044:80.0, week-054:114.6 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.72
+  [pass] source_agreement: week-054: Dice 1.00
+  [pass] registration: NCC after registration 0.86
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-010 week-012 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.9, week-012:6.4 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 0.86
+  [pass] source_agreement: week-012: Dice 1.00
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-010 week-020 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.9, week-012:6.4, week-020:4.1 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 0.86
+  [pass] source_agreement: week-020: Dice 0.79
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: SD with primary source, PR with the other source
+  decision: continue
+  final: answer SD
+
+=== Patient-010 week-032 | expert PR | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.9, week-012:6.4, week-020:4.1, week-032:1.0 new_lesion=False -> PR
+  [pass] source_agreement: week-003: Dice 0.86
+  [pass] source_agreement: week-032: Dice 0.72
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PR
+
+=== Patient-010 week-040 | expert PR | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.9, week-012:6.4, week-020:4.1, week-032:1.0, week-040:1.7 new_lesion=False -> PR
+  [pass] source_agreement: week-003: Dice 0.86
+  [pass] source_agreement: week-040: Dice 0.73
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PR
+
+=== Patient-010 week-049 | expert PR | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.9, week-012:6.4, week-020:4.1, week-032:1.0, week-040:1.7, week-049:0.4 new_lesion=False -> PR
+  [pass] source_agreement: week-003: Dice 0.86
+  [pass] source_agreement: week-049: both sources ~empty
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PR
+
+=== Patient-010 week-059 | expert PR | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.9, week-012:6.4, week-020:4.1, week-032:1.0, week-040:1.7, week-049:0.4, week-059:0.5 new_lesion=False -> PR
+  [pass] source_agreement: week-003: Dice 0.86
+  [pass] source_agreement: week-059: Dice 0.70
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PR
+
+=== Patient-011 week-012 | expert SD | injected swap week-002 and week-012 swapped
+source=hd-glio reg=default vols(ml)=week-002:9.5, week-012:8.9 new_lesion=False -> SD
+  [pass] source_agreement: week-002: Dice 0.74
+  [pass] source_agreement: week-012: Dice 0.74
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-011 week-024 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:8.9, week-012:9.5, week-024:14.2 new_lesion=True -> PD
+  [pass] source_agreement: week-002: Dice 0.74
+  [pass] source_agreement: week-024: Dice 1.00
+  [pass] registration: NCC after registration 0.96
+  [pass] tracking: 1 matched, 1 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-011 week-032 | expert PD | injected swap week-024 and week-032 swapped
+source=hd-glio reg=default vols(ml)=week-002:8.9, week-012:9.5, week-024:14.3, week-032:14.2 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.74
+  [pass] source_agreement: week-032: Dice 1.00
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [warn] perturbation_stability: PD flips to SD under +/-15 % volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: abstain
+  final: abstain PD
+
+=== Patient-011 week-041 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:8.9, week-012:9.5, week-024:14.2, week-032:14.3, week-041:26.3 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.74
+  [pass] source_agreement: week-041: Dice 0.87
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-011 week-053 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:8.9, week-012:9.5, week-024:14.2, week-032:14.3, week-041:26.3, week-053:20.4 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.74
+  [pass] source_agreement: week-053: Dice 0.85
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: continue
+  final: answer PD
+
+=== Patient-011 week-061 | expert PD | injected corrupt_registration registration rotated by 16 deg
+source=hd-glio reg=default vols(ml)=week-002:8.9, week-012:9.5, week-024:14.2, week-032:14.3, week-041:26.3, week-053:20.4, week-061:27.2 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.74
+  [pass] source_agreement: week-061: Dice 0.87
+  [fail] registration: NCC after registration 0.50
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: retry
+source=hd-glio reg=robust vols(ml)=week-002:8.9, week-012:9.5, week-024:14.2, week-032:14.3, week-041:26.3, week-053:20.4, week-061:27.2 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.74
+  [pass] source_agreement: week-061: Dice 0.87
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-012 week-009 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:10.6, week-009:6.0 new_lesion=False -> SD
+  [pass] source_agreement: week-001: Dice 1.00
+  [pass] source_agreement: week-009: Dice 0.84
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-012 week-018 | expert SD | injected swap week-009 and week-018 swapped
+source=hd-glio reg=default vols(ml)=week-001:10.6, week-009:5.9, week-018:6.0 new_lesion=False -> SD
+  [pass] source_agreement: week-001: Dice 1.00
+  [pass] source_agreement: week-018: Dice 0.84
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-012 week-030 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:10.6, week-009:6.0, week-018:5.9, week-030:19.2 new_lesion=False -> PD
+  [pass] source_agreement: week-001: Dice 1.00
+  [warn] source_agreement: week-030: Dice 0.41, volume ratio 3.8
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: abstain
+  final: abstain PD
+
+=== Patient-012 week-038 | expert PD | injected drop_lesion largest lesion removed at baseline week-001
+source=hd-glio reg=default vols(ml)=week-001:0.0, week-009:6.0, week-018:5.9, week-030:19.2, week-038:10.5 new_lesion=False -> PD
+  [warn] source_agreement: week-001: Dice 0.00, volume ratio 10634.6
+  [pass] source_agreement: week-038: Dice 0.75
+  [pass] registration: NCC after registration 0.95
+  [pass] tracking: 1 matched, 0 new
+  [fail] volume_plausibility: week-001->week-009: 0.0 -> 6.0 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-001:10.6, week-009:8.3, week-018:11.0, week-030:5.0, week-038:17.6 new_lesion=False -> PD
+  [warn] source_agreement: week-001: Dice 0.00, volume ratio 10634.6
+  [pass] source_agreement: week-038: Dice 0.75
+  [pass] registration: NCC after registration 0.95
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-012 week-050 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:10.6, week-009:6.0, week-018:5.9, week-030:19.2, week-038:10.5, week-050:20.9 new_lesion=False -> PD
+  [pass] source_agreement: week-001: Dice 1.00
+  [pass] source_agreement: week-050: Dice 0.79
+  [pass] registration: NCC after registration 0.91
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-012 week-059 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:10.6, week-009:6.0, week-018:5.9, week-030:19.2, week-038:10.5, week-050:20.9, week-059:39.1 new_lesion=False -> PD
+  [pass] source_agreement: week-001: Dice 1.00
+  [pass] source_agreement: week-059: Dice 0.91
+  [pass] registration: NCC after registration 0.92
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-013 week-012 | expert SD | injected erode mask eroded (r=3) at week-012
+source=hd-glio reg=default vols(ml)=week-003:13.6, week-012:3.2 new_lesion=False -> PR
+  [pass] source_agreement: week-003: Dice 1.00
+  [warn] source_agreement: week-012: Dice 0.34, volume ratio 4.8
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PR with primary source, SD with the other source
+  decision: abstain
+  final: abstain PR
+
+=== Patient-013 week-022 | expert SD | injected corrupt_registration registration rotated by 20 deg
+source=hd-glio reg=default vols(ml)=week-003:13.6, week-012:12.0, week-022:11.8 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-022: Dice 1.00
+  [fail] registration: NCC after registration 0.32
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: retry
+source=hd-glio reg=robust vols(ml)=week-003:13.6, week-012:12.0, week-022:11.8 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-022: Dice 1.00
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-013 week-034 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:13.6, week-012:12.0, week-022:11.8, week-034:14.5 new_lesion=True -> PD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-034: Dice 1.00
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 1 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-013 week-046 | expert SD | injected drop_lesion largest lesion removed at baseline week-003
+source=hd-glio reg=default vols(ml)=week-003:0.0, week-012:12.0, week-022:11.8, week-034:14.5, week-046:14.4 new_lesion=False -> PD
+  [warn] source_agreement: week-003: Dice 0.00, volume ratio 13581.0
+  [pass] source_agreement: week-046: Dice 0.67
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 2 matched, 0 new
+  [fail] volume_plausibility: week-003->week-012: 0.0 -> 12.0 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-003:13.6, week-012:15.4, week-022:11.8, week-034:14.5, week-046:7.2 new_lesion=False -> SD
+  [warn] source_agreement: week-003: Dice 0.00, volume ratio 13581.0
+  [pass] source_agreement: week-046: Dice 0.67
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: abstain
+  final: abstain SD
+
+=== Patient-013 week-055 | expert PD | injected erode mask eroded (r=3) at week-055
+source=hd-glio reg=default vols(ml)=week-003:13.6, week-012:12.0, week-022:11.8, week-034:14.5, week-046:14.4, week-055:1.3 new_lesion=False -> PR
+  [pass] source_agreement: week-003: Dice 1.00
+  [warn] source_agreement: week-055: Dice 0.18, volume ratio 10.0
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 2 matched, 0 new
+  [fail] volume_plausibility: week-046->week-055: 14.4 -> 1.3 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PR with primary source, PD with the other source
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-003:13.6, week-012:15.4, week-022:11.8, week-034:14.5, week-046:7.2, week-055:12.8 new_lesion=False -> PD
+  [pass] source_agreement: week-003: Dice 1.00
+  [warn] source_agreement: week-055: Dice 0.18, volume ratio 10.0
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, PR with the other source
+  decision: abstain
+  final: abstain PD
+
+=== Patient-013 week-066 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:13.6, week-012:12.0, week-022:11.8, week-034:14.5, week-046:14.4, week-055:9.0, week-066:10.4 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [warn] source_agreement: week-066: Dice 0.00, volume ratio 10354.5
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: SD with primary source, CR with the other source
+  decision: abstain
+  final: abstain SD
+
+=== Patient-014 week-015 | expert SD | injected corrupt_registration registration rotated by 27 deg
+source=hd-glio reg=default vols(ml)=week-003:8.6, week-015:0.0 new_lesion=False -> CR
+  [pass] source_agreement: week-003: Dice 1.00
+  [warn] source_agreement: week-015: Dice 0.00, volume ratio 10199.2
+  [fail] registration: NCC after registration 0.37
+  [pass] tracking: 0 matched, 0 new
+  [fail] volume_plausibility: week-003->week-015: 8.6 -> 0.0 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: CR with primary source, SD with the other source
+  decision: retry
+source=deepbratumia reg=robust vols(ml)=week-003:8.6, week-015:10.2 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [warn] source_agreement: week-015: Dice 0.00, volume ratio 10199.2
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: SD with primary source, CR with the other source
+  decision: abstain
+  final: abstain SD
+
+=== Patient-014 week-025 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.6, week-015:0.0, week-025:8.2 new_lesion=True -> PD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-025: Dice 0.85
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 0 matched, 1 new
+  [fail] volume_plausibility: week-003->week-015: 8.6 -> 0.0 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-003:8.6, week-015:10.2, week-025:11.0 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-025: Dice 0.85
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [warn] perturbation_stability: SD flips to PD under +/-15 % volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: abstain
+  final: abstain SD
+
+=== Patient-014 week-034 | expert SD | injected drop_lesion largest lesion removed at baseline week-003
+source=hd-glio reg=default vols(ml)=week-003:0.0, week-015:0.0, week-025:8.2, week-034:8.1 new_lesion=False -> PD
+  [warn] source_agreement: week-003: Dice 0.00, volume ratio 8599.5
+  [pass] source_agreement: week-034: Dice 1.00
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [fail] volume_plausibility: week-015->week-025: 0.0 -> 8.2 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-003:8.6, week-015:10.2, week-025:11.0, week-034:8.1 new_lesion=False -> SD
+  [warn] source_agreement: week-003: Dice 0.00, volume ratio 8599.5
+  [pass] source_agreement: week-034: Dice 1.00
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: abstain
+  final: abstain SD
+
+=== Patient-014 week-044 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.6, week-015:0.0, week-025:8.2, week-034:8.1, week-044:15.1 new_lesion=False -> PD
+  [pass] source_agreement: week-003: Dice 1.00
+  [warn] source_agreement: week-044: Dice 0.62, volume ratio 2.2
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [fail] volume_plausibility: week-003->week-015: 8.6 -> 0.0 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-003:8.6, week-015:10.2, week-025:11.0, week-034:8.1, week-044:33.4 new_lesion=False -> PD
+  [pass] source_agreement: week-003: Dice 1.00
+  [warn] source_agreement: week-044: Dice 0.62, volume ratio 2.2
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-014 week-055 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.6, week-015:0.0, week-025:8.2, week-034:8.1, week-044:15.1, week-055:10.9 new_lesion=False -> PD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-055: Dice 1.00
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [fail] volume_plausibility: week-003->week-015: 8.6 -> 0.0 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-003:8.6, week-015:10.2, week-025:11.0, week-034:8.1, week-044:33.4, week-055:10.9 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-055: Dice 1.00
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [warn] perturbation_stability: SD flips to PD under +/-15 % volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: abstain
+  final: abstain SD
+
+=== Patient-014 week-064 | expert SD | injected corrupt_registration registration rotated by 16 deg
+source=hd-glio reg=default vols(ml)=week-003:8.6, week-015:0.0, week-025:8.2, week-034:8.1, week-044:15.1, week-055:10.9, week-064:7.1 new_lesion=False -> PD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-064: Dice 1.00
+  [pass] registration: NCC after registration 0.51
+  [pass] tracking: 1 matched, 0 new
+  [fail] volume_plausibility: week-003->week-015: 8.6 -> 0.0 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-003:8.6, week-015:10.2, week-025:11.0, week-034:8.1, week-044:33.4, week-055:10.9, week-064:7.1 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-064: Dice 1.00
+  [pass] registration: NCC after registration 0.51
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: continue
+  final: answer SD
+
+=== Patient-014 week-072 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.6, week-015:0.0, week-025:8.2, week-034:8.1, week-044:15.1, week-055:10.9, week-064:7.1, week-072:12.6 new_lesion=False -> PD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-072: Dice 0.87
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [fail] volume_plausibility: week-003->week-015: 8.6 -> 0.0 ml
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-003:8.6, week-015:10.2, week-025:11.0, week-034:8.1, week-044:33.4, week-055:10.9, week-064:7.1, week-072:9.7 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-072: Dice 0.87
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [warn] perturbation_stability: SD flips to PD under +/-15 % volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: abstain
+  final: abstain SD
+
+=== Patient-015 week-012 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:8.7, week-012:11.0 new_lesion=False -> SD
+  [pass] source_agreement: week-001: Dice 0.73
+  [pass] source_agreement: week-012: Dice 1.00
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [warn] perturbation_stability: SD flips to PD under +/-15 % volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-015 week-022 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:8.7, week-012:11.0, week-022:15.9 new_lesion=True -> PD
+  [pass] source_agreement: week-001: Dice 0.73
+  [pass] source_agreement: week-022: Dice 1.00
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 1 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-015 week-033 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:8.7, week-012:11.0, week-022:15.9, week-033:23.9 new_lesion=False -> PD
+  [pass] source_agreement: week-001: Dice 0.73
+  [pass] source_agreement: week-033: Dice 0.87
+  [pass] registration: NCC after registration 0.95
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-015 week-042 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:8.7, week-012:11.0, week-022:15.9, week-033:23.9, week-042:36.6 new_lesion=False -> PD
+  [pass] source_agreement: week-001: Dice 0.73
+  [pass] source_agreement: week-042: Dice 0.89
+  [pass] registration: NCC after registration 0.88
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-015 week-052 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:8.7, week-012:11.0, week-022:15.9, week-033:23.9, week-042:36.6, week-052:57.7 new_lesion=False -> PD
+  [pass] source_agreement: week-001: Dice 0.73
+  [pass] source_agreement: week-052: Dice 0.83
+  [pass] registration: NCC after registration 0.84
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-016 week-014 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:7.2, week-014:14.8 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.72
+  [pass] source_agreement: week-014: Dice 0.73
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: continue
+  final: answer PD
+
+=== Patient-016 week-026 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:7.2, week-014:14.8, week-026:17.2 new_lesion=True -> PD
+  [pass] source_agreement: week-002: Dice 0.72
+  [pass] source_agreement: week-026: Dice 0.85
+  [pass] registration: NCC after registration 0.96
+  [pass] tracking: 1 matched, 1 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-016 week-037 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:7.2, week-014:14.8, week-026:17.2, week-037:17.2 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.72
+  [pass] source_agreement: week-037: Dice 1.00
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-016 week-045 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:7.2, week-014:14.8, week-026:17.2, week-037:17.2, week-045:19.2 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.72
+  [pass] source_agreement: week-045: Dice 0.75
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-016 week-055 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-002:7.2, week-014:14.8, week-026:17.2, week-037:17.2, week-045:19.2, week-055:31.7 new_lesion=False -> PD
+  [pass] source_agreement: week-002: Dice 0.72
+  [pass] source_agreement: week-055: Dice 0.88
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-017 week-009 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:13.8, week-009:11.1 new_lesion=True -> PD
+  [pass] source_agreement: week-001: Dice 1.00
+  [pass] source_agreement: week-009: Dice 0.82
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 1 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-017 week-021 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:13.8, week-009:11.1, week-021:10.2 new_lesion=False -> SD
+  [pass] source_agreement: week-001: Dice 1.00
+  [pass] source_agreement: week-021: Dice 0.70
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: continue
+  final: answer SD
+
+=== Patient-017 week-032 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:13.8, week-009:11.1, week-021:10.2, week-032:21.9 new_lesion=False -> PD
+  [pass] source_agreement: week-001: Dice 1.00
+  [pass] source_agreement: week-032: Dice 1.00
+  [pass] registration: NCC after registration 0.93
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-017 week-041 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:13.8, week-009:11.1, week-021:10.2, week-032:21.9, week-041:55.8 new_lesion=False -> PD
+  [pass] source_agreement: week-001: Dice 1.00
+  [pass] source_agreement: week-041: Dice 0.80
+  [pass] registration: NCC after registration 0.92
+  [pass] tracking: 2 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-018 week-013 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.5, week-013:4.5 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-013: Dice 0.68
+  [pass] registration: NCC after registration 0.95
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-018 week-025 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.5, week-013:4.5, week-025:3.3 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-025: Dice 0.81
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [warn] perturbation_stability: SD flips to PR under +/-15 % volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-018 week-033 | expert PR | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.5, week-013:4.5, week-025:3.3, week-033:2.6 new_lesion=False -> PR
+  [pass] source_agreement: week-003: Dice 1.00
+  [warn] source_agreement: week-033: Dice 0.63, volume ratio 2.2
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PR with primary source, SD with the other source
+  decision: abstain
+  final: abstain PR
+
+=== Patient-018 week-043 | expert PR | injected swap week-033 and week-043 swapped
+source=hd-glio reg=default vols(ml)=week-003:8.5, week-013:4.5, week-025:3.3, week-033:3.1, week-043:2.6 new_lesion=False -> PR
+  [pass] source_agreement: week-003: Dice 1.00
+  [warn] source_agreement: week-043: Dice 0.63, volume ratio 2.2
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PR with primary source, PD with the other source
+  decision: abstain
+  final: abstain PR
+
+=== Patient-018 week-051 | expert PR | injected none 
+source=hd-glio reg=default vols(ml)=week-003:8.5, week-013:4.5, week-025:3.3, week-033:2.6, week-043:3.1, week-051:0.8 new_lesion=False -> PR
+  [pass] source_agreement: week-003: Dice 1.00
+  [warn] source_agreement: week-051: Dice 0.49, volume ratio 3.1
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PR
+
+=== Patient-019 week-010 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-001:7.5, week-010:6.0 new_lesion=False -> SD
+  [pass] source_agreement: week-001: Dice 0.86
+  [pass] source_agreement: week-010: Dice 1.00
+  [pass] registration: NCC after registration 0.97
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-019 week-018 | expert PR | injected none 
+source=hd-glio reg=default vols(ml)=week-001:7.5, week-010:6.0, week-018:1.5 new_lesion=False -> PR
+  [pass] source_agreement: week-001: Dice 0.86
+  [pass] source_agreement: week-018: Dice 1.00
+  [pass] registration: NCC after registration 0.98
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PR
+
+=== Patient-019 week-028 | expert PR | injected drop_lesion largest lesion removed at baseline week-001
+source=hd-glio reg=default vols(ml)=week-001:0.0, week-010:6.0, week-018:1.5, week-028:0.9 new_lesion=False -> SD
+  [warn] source_agreement: week-001: Dice 0.00, volume ratio 10101.4
+  [warn] source_agreement: week-028: Dice 0.51, volume ratio 2.9
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [fail] volume_plausibility: week-001->week-010: 0.0 -> 6.0 ml
+  [warn] perturbation_stability: SD flips to PD under +/-15 % volume jitter
+  [warn] label_stability: SD with primary source, PD with the other source
+  decision: retry
+source=deepbratumia reg=default vols(ml)=week-001:10.1, week-010:6.0, week-018:1.5, week-028:2.6 new_lesion=False -> PD
+  [warn] source_agreement: week-001: Dice 0.00, volume ratio 10101.4
+  [warn] source_agreement: week-028: Dice 0.51, volume ratio 2.9
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [warn] perturbation_stability: PD flips to PR under +/-15 % volume jitter
+  [warn] label_stability: PD with primary source, SD with the other source
+  decision: abstain
+  final: abstain PD
+
+=== Patient-019 week-040 | expert PR | injected none 
+source=hd-glio reg=default vols(ml)=week-001:7.5, week-010:6.0, week-018:1.5, week-028:0.9, week-040:1.0 new_lesion=False -> PR
+  [pass] source_agreement: week-001: Dice 0.86
+  [pass] source_agreement: week-040: Dice 0.67
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PR
+
+=== Patient-020 week-014 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:7.4, week-014:7.6 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [warn] source_agreement: week-014: Dice 0.66, volume ratio 2.0
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-020 week-025 | expert SD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:7.4, week-014:7.6, week-025:3.5 new_lesion=False -> SD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-025: Dice 0.81
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer SD
+
+=== Patient-020 week-036 | expert SD | injected erode mask eroded (r=3) at week-036
+source=hd-glio reg=default vols(ml)=week-003:7.4, week-014:7.6, week-025:3.5, week-036:1.4 new_lesion=False -> PR
+  [pass] source_agreement: week-003: Dice 1.00
+  [warn] source_agreement: week-036: Dice 0.42, volume ratio 3.7
+  [pass] registration: NCC after registration 0.99
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [warn] label_stability: PR with primary source, PD with the other source
+  decision: abstain
+  final: abstain PR
+
+=== Patient-020 week-047 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:7.4, week-014:7.6, week-025:3.5, week-036:7.3, week-047:6.8 new_lesion=False -> PD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-047: Dice 1.00
+  [pass] registration: NCC after registration 0.96
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-020 week-057 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:7.4, week-014:7.6, week-025:3.5, week-036:7.3, week-047:6.8, week-057:22.3 new_lesion=False -> PD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-057: Dice 1.00
+  [pass] registration: NCC after registration 0.93
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+
+=== Patient-020 week-068 | expert PD | injected none 
+source=hd-glio reg=default vols(ml)=week-003:7.4, week-014:7.6, week-025:3.5, week-036:7.3, week-047:6.8, week-057:22.3, week-068:31.0 new_lesion=False -> PD
+  [pass] source_agreement: week-003: Dice 1.00
+  [pass] source_agreement: week-068: Dice 1.00
+  [pass] registration: NCC after registration 0.87
+  [pass] tracking: 1 matched, 0 new
+  [pass] volume_plausibility: all consecutive changes plausible
+  [pass] perturbation_stability: stable under volume jitter
+  [pass] label_stability: same label with both sources
+  decision: continue
+  final: answer PD
+

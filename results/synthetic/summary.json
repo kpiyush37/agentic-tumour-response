@@ -1,0 +1,35 @@
+{
+  "clean": {
+    "n_cases": 100,
+    "acc_no_verifier": 0.7,
+    "acc_all_after_retry": 0.77,
+    "coverage": 0.8,
+    "acc_answered": 0.85,
+    "aurc_verifier": 0.1108822234930479,
+    "aurc_no_verifier": 0.3,
+    "false_alarm_rate_clean": 0.48,
+    "abstain_rate_clean": 0.2
+  },
+  "injected": {
+    "n_cases": 100,
+    "acc_no_verifier": 0.65,
+    "acc_all_after_retry": 0.78,
+    "coverage": 0.71,
+    "acc_answered": 0.8732394366197183,
+    "aurc_verifier": 0.10003492921820216,
+    "aurc_no_verifier": 0.35,
+    "detection_rate": 0.84,
+    "abstain_rate_injected": 0.6,
+    "detection_by_failure": {
+      "corrupt_registration": 1.0,
+      "drop_lesion": 1.0,
+      "erode": 1.0,
+      "shift": 0.75,
+      "swap": 0.4
+    },
+    "false_alarm_rate_clean": 0.44,
+    "abstain_rate_clean": 0.18666666666666668
+  },
+  "patients": 20,
+  "inject_both_sources": false
+}

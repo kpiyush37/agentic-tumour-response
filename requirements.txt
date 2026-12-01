@@ -1,0 +1,10 @@
+nibabel
+SimpleITK
+numpy
+pandas
+scipy
+scikit-image
+scikit-learn
+matplotlib
+tqdm
+pytest
